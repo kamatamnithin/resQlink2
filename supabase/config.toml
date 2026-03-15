@@ -1,0 +1,5 @@
+# Supabase Configuration
+# Edge Functions are disabled - app uses direct database access instead
+
+[functions.make-server]
+enabled = false

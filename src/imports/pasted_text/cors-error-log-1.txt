@@ -1,0 +1,137 @@
+Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/update-status' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/update-status:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all:1   Failed to load resource: net::ERR_FAILED
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location:1   Failed to load resource: net::ERR_FAILED
+6[Violation] Only request geolocation information in response to a user gesture.
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   GET https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all net::ERR_FAILED
+handleApiCall @ api.ts:16
+getAllEmergencies @ api.ts:172
+loadEmergencies @ AmbulanceDashboard.tsx:133
+(anonymous) @ AmbulanceDashboard.tsx:41
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   POST https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location net::ERR_FAILED
+handleApiCall @ api.ts:16
+updateLocation @ api.ts:308
+(anonymous) @ AmbulanceDashboard.tsx:77
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   GET https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all net::ERR_FAILED
+handleApiCall @ api.ts:16
+getAllEmergencies @ api.ts:172
+loadEmergencies @ AmbulanceDashboard.tsx:133
+(anonymous) @ AmbulanceDashboard.tsx:41
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   POST https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location net::ERR_FAILED
+handleApiCall @ api.ts:16
+updateLocation @ api.ts:308
+(anonymous) @ AmbulanceDashboard.tsx:77
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   GET https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all net::ERR_FAILED
+handleApiCall @ api.ts:16
+getAllEmergencies @ api.ts:172
+loadEmergencies @ AmbulanceDashboard.tsx:133
+(anonymous) @ AmbulanceDashboard.tsx:41
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   POST https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location net::ERR_FAILED
+handleApiCall @ api.ts:16
+updateLocation @ api.ts:308
+(anonymous) @ AmbulanceDashboard.tsx:77
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   GET https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all net::ERR_FAILED
+handleApiCall @ api.ts:16
+getAllEmergencies @ api.ts:172
+loadEmergencies @ AmbulanceDashboard.tsx:133
+(anonymous) @ AmbulanceDashboard.tsx:41
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   POST https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location net::ERR_FAILED
+handleApiCall @ api.ts:16
+updateLocation @ api.ts:308
+(anonymous) @ AmbulanceDashboard.tsx:77
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   GET https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all net::ERR_FAILED
+handleApiCall @ api.ts:16
+getAllEmergencies @ api.ts:172
+loadEmergencies @ AmbulanceDashboard.tsx:133
+(anonymous) @ AmbulanceDashboard.tsx:41
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   POST https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location net::ERR_FAILED
+handleApiCall @ api.ts:16
+updateLocation @ api.ts:308
+(anonymous) @ AmbulanceDashboard.tsx:77
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   GET https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/emergency/all net::ERR_FAILED
+handleApiCall @ api.ts:16
+getAllEmergencies @ api.ts:172
+loadEmergencies @ AmbulanceDashboard.tsx:133
+(anonymous) @ AmbulanceDashboard.tsx:41
+ambulance:1  Access to fetch at 'https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location' from origin 'http://localhost:5173' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+api.ts:16   POST https://nenvsuldcrguwvfxzxbw.supabase.co/functions/v1/make-server-1a9f2f97/profile/location net::ERR_FAILED
+handleApiCall @ api.ts:16
+updateLocation @ api.ts:308
+(anonymous) @ AmbulanceDashboard.tsx:77
